@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Finite fields of exactly eight elements qualify. Infinite fields qualify as well, and the graph may be empty or disconnected with loops or parallel edges where possible.",
+      "clause": "field-and-graph-domain",
+      "conclusion": "Every finite multigraph enters the implication after labelling its vertices and edges by finite ordinals. The orientation records endpoints without imposing directed reachability.",
+      "definitions": "A characteristic two field admits an injection from an eight-element set exactly when it has at least eight distinct elements. Two endpoint functions encode an undirected multigraph with edge identifiers.",
+      "dependencies": "Field and CharP are Mathlib classes. The paired endpoint functions permit equal endpoints and multiple edge identifiers with the same endpoints.",
+      "hypotheses": "Characteristic two and the size bound constrain the same field named in the representability premise. Graph size is finite and arbitrary.",
+      "nonvacuity": "The field of eight elements provides an instance of the field domain. A triangle with a loop at each vertex is a graph in the domain.",
+      "quantifiers": "The universal field binder precedes the binders for the vertex count, edge count, and endpoint data. The graph may vary with the field.",
+      "scope_and_credit": "Ganguly uses this field range in Question Nine Point One on printed page thirty-nine. Section Two, subsection Four states the finite multigraph convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty forests are included. The original graph need not already contain a rigid pair, and graphs representable over the fixed field do not trigger the implication.",
+      "clause": "direction-and-claim",
+      "conclusion": "The formal proposition is the affirmative answer to the second sentence. It requires a forest whose contraction contains a rigidly linked pair whenever the antecedent holds.",
+      "definitions": "The antecedent negates the existence of a Chow representation over the chosen field. IsForest, Joined, contract, and IsRigidPair interpret the consequent.",
+      "dependencies": "The implication uses the exact local definitions. Corollary Three Point Five and Theorem Six Point Six establish the converse as mathematical background.",
+      "hypotheses": "The antecedent is that the graphical symplectic matroid fails to be representable over the already bound field.",
+      "nonvacuity": "The registered witness from the adjacent question has three vertices and is nonrepresentable over each qualifying field. Its antecedent therefore has actual instances.",
+      "quantifiers": "For each qualifying field and graph, the negative representability premise precedes one existential forest and one existential pair in the contraction of that forest.",
+      "scope_and_credit": "Ganguly independently asks this implication in the second sentence of Question Nine Point One. The general characterization in the first sentence has a wider scope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty edge set fails nonemptiness, and disconnected unions of cycles fail connectivity. Two loops at one vertex have degree four.",
+      "clause": "cycles-and-loops",
+      "conclusion": "A single loop and two distinct parallel edges between distinct vertices are allowed cycles, with lengths one and two respectively.",
+      "definitions": "The source and target incidence counts are added. A loop therefore contributes both incidences, and the Boolean cut predicate expresses connectivity within the selected edges.",
+      "dependencies": "Finset filters preserve edge identities, and the component test ranges over cuts constant across each selected edge.",
+      "hypotheses": "Nonemptiness is required. Each incident vertex must have exactly two incidences and all incident vertices belong to a single connected component of the selected edge set.",
+      "nonvacuity": "The incidence and cut tests recognize a singleton loop and an ordinary triangle, giving examples of both the multigraph and simple graph cases.",
+      "quantifiers": "The cycle predicates range over finite edge sets and require degree two at every incident vertex and connectivity for every pair of incident vertices.",
+      "scope_and_credit": "Section Two, subsections Four and Five give the multigraph conventions and distinguish loops from cycles of greater length. Definition Six Point Five uses these cycles.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An isolated vertex becomes its own component. The empty forest gives the original graph up to vertex labelling, and uncontracted edges may acquire coincident endpoints.",
+      "clause": "forest-and-contraction",
+      "conclusion": "Contracting one forest edge at a time agrees up to vertex labelling with collapsing each component of the spanning forest. Each edge outside the forest persists.",
+      "definitions": "The map identifies exactly the vertices joined in the spanning forest. The contracted graph has the remaining edge identifiers and both endpoints mapped through that quotient.",
+      "dependencies": "Contract uses the uncontracted edge subtype. The fibre condition in the target links this operation to actual forest contraction.",
+      "hypotheses": "IsForest excludes every cycle contained in the chosen edges. The main proposition additionally requires surjectivity and equivalence of quotient equality with Joined.",
+      "nonvacuity": "A valid quotient exists for every forest because the finite set of connected components can be labelled. The empty forest always supplies one choice of forest.",
+      "quantifiers": "The main proposition existentially chooses a subset of edges, a finite quotient vertex count, and a surjective vertex map. Forest acyclicity ranges over every subset of the chosen edges.",
+      "scope_and_credit": "Section Two, subsection Five, printed page eleven defines forest contraction. Corollary Three Point Five explains why representations descend along it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A nonempty linking family whose core is empty meets the containment condition. An empty linking family, a loop as either short cycle, or cycles merely meeting at vertices cannot suffice.",
+      "clause": "rigidly-linked-pair",
+      "conclusion": "The existential pair is rigid precisely when its nonempty linking family has a core contained in one of the two vertex sets. Either side may supply the global containment.",
+      "definitions": "Linking uses non-disjoint edge sets separately against each cycle. The core is their common incident-vertex intersection, and a single disjunct must contain that entire intersection.",
+      "dependencies": "IsLinkingCycle uses the same IsCycle as the short pair. Because the family membership test uses the graph argument, every linking cycle is searched in the contracted graph.",
+      "hypotheses": "Both edge sets must be cycles, both lengths must be two or three, and their incident-vertex sets must be disjoint. A linking cycle must exist.",
+      "nonvacuity": "The two end triangles of the prism and the cycles using its matching edges give a nonempty linking family with empty core, as in Corollary Six Point Seven.",
+      "quantifiers": "The target existentially chooses two cycles in the contracted graph. The linking family ranges over all cycles meeting both in an edge, and core membership quantifies over the entire family.",
+      "scope_and_credit": "Ganguly gives this definition in Definition Six Point Five on printed page twenty-three. Proposition Six Point Nine illustrates the two-triangle contraction in the prism subdivision case.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Isolated vertices are tree components. A loop can be a unique cycle and satisfies the parity condition exactly when starred.",
+      "clause": "chow-independence-and-rank",
+      "conclusion": "Chow selects precisely the admissible independent sets in the paper, and their maximum cardinality is the number of rows required for representation.",
+      "definitions": "A marking gives each edge no mark, an unstarred mark, or a starred mark. Good uses the selected edge set and the cycles of its component.",
+      "dependencies": "Component sizes and cycle counts use the selected spanning subgraph. The incident cut and degree definitions determine the relevant finite connected components and cycles.",
+      "hypotheses": "A component must be a tree or have exactly one cycle with an odd number of starred edges on that cycle. Off-cycle stars do not change the parity test.",
+      "nonvacuity": "The all-absent marking makes every component an isolated tree, which guarantees an independent selection even when no edges are selected.",
+      "quantifiers": "Each marking is tested at every vertex, so every component is tested. The rank has both an attaining selection and an upper bound on all independent selections.",
+      "scope_and_credit": "Definition Two Point Ten and Lemma Two Point Twelve give independence and rank for Chow’s matroid. Corollary Three Point Five includes graphs with loops.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A change of column ordering does not change whether the determinant vanishes. Rank zero is covered by the empty row index and empty minor.",
+      "clause": "isotropic-representation",
+      "conclusion": "A rank-sized admissible square minor is nonzero exactly when its selected signed edges are independent. At maximal size these selections are precisely bases.",
+      "definitions": "Matrix rows are indexed by the rank. A Boolean chooses the unstarred or starred column of each edge, and Isotropic sums the paired coordinate differences for each row pair.",
+      "dependencies": "Mathlib supplies the determinant and row linear independence. FromColumns converts an ordered injective selection into the same edge marking used by Chow.",
+      "hypotheses": "The matrix must have full row rank and isotropic row space. Only injective edge selections enter the admissible square-minor test.",
+      "nonvacuity": "The empty graph admits the rank-zero representation. The matrix criterion also imposes substantive restrictions in positive rank through both directions of the determinant test.",
+      "quantifiers": "Representability existentially chooses the Chow rank and one matrix. For every ordering of distinct edge identifiers and every marking choice, the determinant criterion is an equivalence.",
+      "scope_and_credit": "The matrix requirements are from Definition Two Point Nine. The same range of admissible bases is determined using Definition Two Point Ten.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "119025084171b45ae755b2a7316bfb6ffc8a94259a4883d5a6c17827d4c705cb",
+  "repository": "lean4human/L4H-20261211-150826-28E8-RigidlyLinkedCyclesAfterForestContraction",
+  "reviewer_operation": "site-review-Fygt_nN70pHmd0oSpz05LYDAhdbrPw8Y0RSRaLcur8Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen question is the second sentence of Question Nine Point One. The audit covers its same-field nonrepresentability premise, characteristic and cardinality bounds, finite multigraph convention, signed independence and representation, the existential forest and exact component contraction, and every cycle length, disjointness, linking family and core requirement in the conclusion. The first sentence asks for a broader classification and is a separate task.",
+  "source_digest": "8086698b1ddb1f4356f261f0ffab37a8e7b61a96ba8687b2123a9ae75d8b2dec",
+  "target_id": "proposition"
+}

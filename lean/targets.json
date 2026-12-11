@@ -24,6 +24,30 @@
           "value": "原问检验一类图障碍能否检测指定特征和大小的各域上的所有不可表示情形。反例利用了原文允许的自环。"
         }
       },
+      "review": {
+        "boundary_cases": "The size threshold includes eight. Loops and parallel edges are allowed, the forest may be empty, and an empty core passes the containment test when the linking family is nonempty.",
+        "correspondence": {
+          "conclusion": "There exists a forest edge set for which the contracted graph contains two vertex-disjoint cycles of length two or three satisfying the linking and core conditions.",
+          "correspondence": "An injection from eight elements enforces the size bound. Finite endpoint labels encode the graph and a surjective component map implements the contraction, while the core containment chooses one whole short cycle.",
+          "definitions": "Definitions Two Point Nine, Two Point Ten and Six Point Five supply isotropic representation, Chow independence and the rigid pair. Section Two, subsection Five supplies forest contraction.",
+          "hypotheses": "The field has characteristic two and at least eight elements. The graph is an arbitrary finite multigraph under the paper’s convention and its graphical symplectic matroid is nonrepresentable over that same field.",
+          "reviewer": "site-review-Fygt_nN70pHmd0oSpz05LYDAhdbrPw8Y0RSRaLcur8Q",
+          "scope": "This audit covers the independently phrased second sentence of Question Nine Point One. The classifying task in the first sentence and the closure and complexity questions have separate statements.",
+          "source_statement": "The second sentence of Question Nine Point One in the fixed second arXiv version asks whether nonrepresentability over the field just specified implies a rigidly linked pair after contracting some forest."
+        },
+        "dependencies": "The target imports Mathlib for the field and matrix vocabulary and defines its graph predicates locally. The paper’s contraction and obstruction results establish the opposite implication as background.",
+        "domains": "Fields may be finite or infinite. Any finite undirected multigraph can be relabelled by finite ordinals for vertices and edges, with equal endpoints and repeated pairs permitted.",
+        "evidence": {
+          "audit_sha256": "728d5ea9d276f1cb33dd9568c67a42bab7a76ad33a478c4a8254a37510231e1d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "119025084171b45ae755b2a7316bfb6ffc8a94259a4883d5a6c17827d4c705cb"
+        },
+        "nonvacuity": "The paper supplies examples of rigidly linked pairs. The pinned adjacent theorem supplies nonrepresentability of the triangle with a loop at each vertex over each qualifying field, providing instances of the premise.",
+        "preparer": "site-publication-ef754bbdc9ff7e7a8e43eb513b4a3e296e5bb538",
+        "reviewer": "site-review-Fygt_nN70pHmd0oSpz05LYDAhdbrPw8Y0RSRaLcur8Q",
+        "source_sha256": "8086698b1ddb1f4356f261f0ffab37a8e7b61a96ba8687b2123a9ae75d8b2dec",
+        "target_digest": "969a0662bd993e6af4b371fcbdb08cc454daf3b888e5fd3b00ab9ad18b3ab222"
+      },
       "source": {
         "authors": [
           "Sayantan Ganguly"
@@ -34,7 +58,7 @@
         "revision": "ef754bbdc9ff7e7a8e43eb513b4a3e296e5bb538",
         "sha256": "8086698b1ddb1f4356f261f0ffab37a8e7b61a96ba8687b2123a9ae75d8b2dec"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "969a0662bd993e6af4b371fcbdb08cc454daf3b888e5fd3b00ab9ad18b3ab222"
     }
   }
