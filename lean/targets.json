@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-150826-28E8-RigidlyLinkedCyclesAfterForestContraction",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let \\(K\\) be any field of characteristic \\(2\\) with at least eight elements, and let \\(G=(V,E)\\) be any finite multigraph, allowing loops and parallel edges. Write \\(\\mathcal S(G)\\) for Chow’s graphical symplectic matroid. If \\(\\mathcal S(G)\\) is not representable over \\(K\\), must there exist a forest edge set \\(P\\subseteq E\\) such that \\(G/P\\) contains a rigidly linked pair of cycles?\n\nFor vertex-disjoint cycles \\(C_1,C_2\\) in a multigraph, let \\(\\mathcal Q(C_1,C_2)\\) be the family of all cycles \\(Q\\) meeting each of \\(C_1,C_2\\) in an edge. The pair is rigidly linked if each cycle has length two or three, \\(\\mathcal Q(C_1,C_2)\\ne\\varnothing\\), and the core \\(\\bigcap_{Q\\in\\mathcal Q(C_1,C_2)}V(Q)\\) is contained in \\(V(C_1)\\) or in \\(V(C_2)\\). An empty core satisfies the containment condition.",
+          "title": "Does nonrepresentability of a graphical symplectic matroid force rigidly linked cycles after forest contraction?",
+          "value": "The question tests whether a specific graph obstruction detects every failure of representability over each field in the stated characteristic and size range. The counterexample uses the loops allowed by the source."
+        },
+        "zh": {
+          "statement": "设 \\(K\\) 是任意特征为 \\(2\\) 且至少有八个元素的域，\\(G=(V,E)\\) 是任意有限多重图，允许自环和平行边。以 \\(\\mathcal S(G)\\) 表示 Chow 的图辛拟阵。若 \\(\\mathcal S(G)\\) 在 \\(K\\) 上不可表示，是否必存在一个森林边集 \\(P\\subseteq E\\)，使收缩图 \\(G/P\\) 含有一对刚性相连的圈？\n\n对多重图中顶点不交的两个圈 \\(C_1,C_2\\)，令 \\(\\mathcal Q(C_1,C_2)\\) 为与这两个圈各至少有一条公共边的所有圈 \\(Q\\) 组成的族。若两圈的长度各为二或三，\\(\\mathcal Q(C_1,C_2)\\ne\\varnothing\\)，且其核 \\(\\bigcap_{Q\\in\\mathcal Q(C_1,C_2)}V(Q)\\) 完全包含在 \\(V(C_1)\\) 或 \\(V(C_2)\\) 中，则称这两个圈刚性相连。空核满足此包含条件。",
+          "title": "图辛拟阵不可表示时，收缩某个森林后必有一对刚性相连的圈吗？",
+          "value": "原问检验一类图障碍能否检测指定特征和大小的各域上的所有不可表示情形。反例利用了原文允许的自环。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sayantan Ganguly"
+        ],
+        "locator": "Section Nine, Question Nine Point One, second sentence, printed page thirty-nine.",
+        "path": "README.md",
+        "prior_credit": "Chow introduced graphical symplectic matroids. Ganguly attributes the general representability problem to P. Sarvepalli and asks this specific forest obstruction question. The paper proves that a rigidly linked pair after forest contraction obstructs representability. A fixed TrureTuring proof of the adjacent question supplies a nonrepresentable triangle with a loop at each vertex. Every forest contraction has at most three vertices, so it cannot contain the required two vertex-disjoint short cycles.",
+        "revision": "ef754bbdc9ff7e7a8e43eb513b4a3e296e5bb538",
+        "sha256": "8086698b1ddb1f4356f261f0ffab37a8e7b61a96ba8687b2123a9ae75d8b2dec"
+      },
+      "state": "preparing",
+      "target_digest": "969a0662bd993e6af4b371fcbdb08cc454daf3b888e5fd3b00ab9ad18b3ab222"
+    }
+  }
 }
